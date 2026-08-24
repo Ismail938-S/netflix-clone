@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.64), rgba(0, 0, 0, 0.64)), url("assets/images/bg.jpg");
+    height: 80vh;
+
+    position: relative;
+    background-color: red;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+}
+
+.main .box {
+    /* margin: auto; */
+    height: 80vh;
+    width: 100%;
+    /* opacity: 0.5; */
+    position: absolute;
+    top: 0;
+    /* background-color: black; */
+    color: red;
+    display: flex;
+
+
+}
+
+.hero-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 23px;
+    padding: 40px 40px;
+
+
+
+}
+
+nav {
+    max-width: 80vw;
+    height: 63px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img {
+
+    width: 130px;
+    position: relative;
+    z-index: 10;
+
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+
+}
+
+.hero {
+    font-family: "Poppins", sans-serif;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    font-weight: bolder;
+    width: 100%;
+    position: relative;
+    z-index: 10;
+    gap: 10px;
+
+
+
+}
+
+.hero> :nth-child(1) {
+    font-size: 30px;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-size: 20px;
+    font-weight: 500;
+    padding: 10px;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 300;
+    padding-bottom: 40px;
+
+}
+
+
+.main input {
+    /* padding: 15px 24px; */
+    font-size: 1rem;
+    font-weight: 400;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.4);
+    border: 1px solid rgba(246, 238, 238, 0.551);
+
+    color: white;
+
+}
+
+.sepration {
+    height: 3px;
+    background-color: rgba(128, 128, 128, 0.585);
+}
+
+.btn {
+    padding: 3px 8px;
+    font-weight: 400;
+    background-color: rgba(248, 243, 243, 0);
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 1px solid white;
+    font-family: "Poppins", sans-serif;
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    /* padding: 3px 24px;
+    font-size: 20px; */
+    font-size: 1rem;
+    font-weight: 400;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+    padding-right: 2rem;
+    border-radius: 4px;
+
+
+}
+
+.btn-red-sm {
+    background-color: red;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    color: white;
+    gap: 2px;
+
+}
+
+.first{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    width: 70vw;
+    margin: auto;
+    height: 30vw;
+
+
+}
+@media screen and (max-width:1300px){
+    .first{
+        flex-wrap: wrap;
+        overflow: hidden;
+    }
+}
+.sec1-image {
+    position: relative;
+}
+
+.sec1-image img {
+    width: 555px;  
+    /* 30vw */
+    position: relative;
+    z-index: 10;
+
+}
+
+.sec1-image video {
+    position: absolute;
+    width: 555px;  
+    /* 30vw */
+    top: 51px;
+    right: 0;
+    height: 30vh;
+}
+
+section.first>div {
+    display: flex;
+    flex-direction: column;
+    /* font-family:"Poppins", sans-serif ; */
+}
+
+
+.first>div :first-child {
+    font-size: 48px;
+    font-weight: bolder;
+    padding: 12px;
+}
+
+.first>div :nth-child(2) {
+    font-size: 20px;
+
+}
+
+.sec-2-image img {
+    height: 20px;
+}
+
+.faq{
+    font-size: 30px;
+    font-weight: bolder;
+    color: white;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    width: auto;
+    /* padding: 10px; */
+}
+.faq h2{
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-size: 48px;
+}
+.faqbox:hover{
+    background-color: grey;
+}
+.faqbox{
+    transition: all 1s ease-in-out;
+    margin-top: 10px;
+    padding: 1.5rem;
+    font-weight: 100;
+    font-size: 24px;
+    display: flex;
+    align-items: flex-start;
+    justify-content:space-between;
+    height: 5vh;
+    width: 60vw;
+    background-color:#2d2d2d;
+    color: white;
+    cursor: pointer;
+    
+}
+.faqbox svg{
+    display: flex;
+   justify-content: flex-end;
+   padding: 24px 0px;
+  
+}
+@media screen and (max-width:1300px){
+    .footer{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+
+    }
+}
+footer{
+    color: white;
+      max-width: 60vw;
+    margin: auto;
+    padding: 34px;
+}
+.Questions{
+  font-size: 20px;
+ 
+}
+.footer{
+    padding-top: 40px;
+    width: 80vw;
+    height: 60vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+   
+}
+.footer a{
+    font-size: 14px;
+    color: white;
+
+}
+.footer-item{
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+  
+}
