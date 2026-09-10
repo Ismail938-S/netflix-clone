@@ -174,18 +174,18 @@ nav button {
 
 
 }
-@media screen and (max-width:1300px){
+/* @media screen and (max-width:1300px){
     .first{
         flex-wrap: wrap;
         overflow: hidden;
     }
-}
+} */
 .sec1-image {
     position: relative;
 }
 
 .sec1-image img {
-    width: 555px;  
+    width: 30vw;  
     /* 30vw */
     position: relative;
     z-index: 10;
@@ -194,7 +194,7 @@ nav button {
 
 .sec1-image video {
     position: absolute;
-    width: 555px;  
+    width: 30vw;  
     /* 30vw */
     top: 51px;
     right: 0;
